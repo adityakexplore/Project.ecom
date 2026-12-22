@@ -50,7 +50,7 @@ const navbarCSS = `
 `;
 const style = document.createElement("style");
 style.textContent = navbarCSS;
-document.head.appendChild(style);
+document.nav.appendChild(style);
 const navbarHTML = `
 <nav class="navbar">
   <span class="droplet"></span>
