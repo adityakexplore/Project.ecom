@@ -106,3 +106,4 @@ const navbarHTML = `
   window.addEventListener('resize', () => place(current()));
 </script>
 `;
+document.body.insertAdjacentHTML("afterbegin", navbarHTML);
