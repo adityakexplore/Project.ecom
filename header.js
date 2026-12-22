@@ -105,24 +105,17 @@ const headerHTML = `
     </a>
 
     <div class="header-right">
-
         <form class="header-search-bar">
-            <img src="stock/search_icon.png" alt="Searchbar" class="search-icon">
+            <img src="icon-svg/search-active.svg" alt="Searchbar" class="search-icon">
             <input type="search" placeholder="Search Products" id="">
         </form>
-
         <span class="divider">|</span>
-
-        <a href="#" class="icon-btn search-mobile">
-            <img src="stock/search_icon.png" alt="Search" draggable="false">
-        </a>
-
         <a href="#" class="icon-btn wishlist">
-            <img src="stock/heart.png" alt="Wishlist">
+            <img src="icon-svg/object-scan-default.svg" alt="Scan">
         </a>
 
         <a href="#" class="icon-btn profile">
-            <img src="stock/user.png" alt="Profile">
+            <img src="icon-svg/profile-active.svg" alt="Profile">
         </a>
 
     </div>
