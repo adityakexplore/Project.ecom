@@ -48,3 +48,10 @@ const navbarCSS = `
   .nav-btn.active { color: #fff; }
   .nav-btn:focus-visible { color: #fff; }
 `;
+const style = document.createElement("style");
+style.textContent = navbarCSS;
+document.head.appendChild(style);
+
+
+// ---------- HTML ----------
+const navbarHTML = `
