@@ -1,4 +1,4 @@
-const navbarCSS
+const navbarCSS = `
 .navbar { position: fixed; bottom: 5px; left: 50%; transform: translateX(-50%); width: 90%; border-radius: 20px; opacity: 80%; border: none; background: #1c1c1e; display: flex; justify-content: space-around; align-items: center; padding: 8px; }
   .nav-btn {
     display: flex;
@@ -47,3 +47,4 @@ const navbarCSS
     display: block; }
   .nav-btn.active { color: #fff; }
   .nav-btn:focus-visible { color: #fff; }
+`;
