@@ -106,7 +106,7 @@ const headerHTML = `
 
     <div class="header-right">
         <form class="header-search-bar">
-            <img src="icon-svg/search-header.svg" alt="Searchbar" class="search-icon" style="color: #000000;">
+            <img src="icon-svg/search-header.svg" alt="Searchbar" class="search-icon">
             <input type="search" placeholder="Search Products" id="">
         </form>
         <span class="divider">|</span>
