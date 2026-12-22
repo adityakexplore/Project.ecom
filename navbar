@@ -1,0 +1,49 @@
+const navbarCSS
+.navbar { position: fixed; bottom: 5px; left: 50%; transform: translateX(-50%); width: 90%; border-radius: 20px; opacity: 80%; border: none; background: #1c1c1e; display: flex; justify-content: space-around; align-items: center; padding: 8px; }
+  .nav-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8px 20px;
+    margin: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #8e8e93;
+    cursor: pointer;
+    position: relative;
+    z-index: 1;
+    transition: color .25s;
+  }
+
+  /* sliding droplet */
+  .droplet {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    background: #3a3a3e;
+    border-radius: 18px;
+    z-index: 0;
+    pointer-events: none;
+  }
+
+  .nav-btn svg {
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+   .nav-btn .icon-fill { 
+    display: none; 
+    fill: currentColor; }
+  .nav-btn.active .icon-line { 
+    display: none; }
+  .nav-btn.active .icon-fill { 
+    display: block; }
+  .nav-btn.active { color: #fff; }
+  .nav-btn:focus-visible { color: #fff; }
