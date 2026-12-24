@@ -70,23 +70,48 @@
       <span class="droplet"></span>
 
       <button class="nav-btn active" aria-label="Home">
-        <object class="icon-line" type="image/svg+xml" data="icon-svg/home-default.svg"></object>
-        <object class="icon-fill" type="image/svg+xml" data="icon-svg/home-active.svg"></object>
-      </button>
-
+        <svg class="icon-line" viewBox="0 0 1000 1000" fill="none"> <path d=" M 500 105 C 470 105, 445 118, 420 138 L 180 330 C 145 358, 125 390, 125 435 L 125 735 C 125 805, 170 850, 240 850 L 760 850 C 830 850, 875 805, 875 735 L 875 435 C 875 390, 855 358, 820 330 L 580 138 C 555 118, 530 105, 500 105 Z"
+           stroke-width="90"/>
+           <path d="M 390 710 H 610"
+           stroke-width="90"/>
+        </svg>
+        <svg class="icon-fill" viewBox="25 25 950 950" fill="none"> <path d="M 500 105 C 470 105 445 118 420 138 L 180 330 C 145 358 125 390 125 435 L 125 735 C 125 805 170 850 240 850 L 760 850 C 830 850 875 805 875 735 L 875 435 C 875 390 855 358 820 330 L 580 138 C 555 118 530 105 500 105 Z M 500 185 C 512 185 524 190 536 200 L 776 392 C 790 404 795 416 795 435 L 795 735 C 795 761 786 770 760 770 L 240 770 C 214 770 205 761 205 735 L 205 435 C 205 416 210 404 224 392 L 464 200 C 476 190 488 185 500 185 Z"
+           stroke-width="20"/>
+           <rect x="390" y="650" width="220" height="60" rx="40"
+           stroke-width="20"/>
+        </svg>
+        </button>
       <button class="nav-btn" aria-label="Search">
-        <object class="icon-line" type="image/svg+xml" data="icon-svg/search-default.svg"></object>
-        <object class="icon-fill" type="image/svg+xml" data="icon-svg/search-active.svg"></object>
+        <svg class="icon-line"viewBox="0 0 100 100"><circle cx="43" cy="43" r="30" fill="none" stroke-width="8"/><line x1="68" y1="68" x2="83" y2="83" stroke-width="8" stroke-linecap="round"/></svg>
+        <svg class="icon-fill" viewBox="0 0 100 100"><circle cx="43" cy="43" r="30" fill="none" stroke-width="11"/><line x1="68" y1="68" x2="83" y2="83" stroke-width="11" stroke-linecap="round"/></svg>
       </button>
       <button class="nav-btn" aria-label="Cart">
-        <object class="icon-line" type="image/svg+xml" data="icon-svg/cart-default.svg"></object>
-        <object class="icon-fill" type="image/svg+xml" data="icon-svg/cart-active.svg"></object>
+        <svg class="icon-line" width="370" height="325" viewBox="0 0 370 325">
+          <g fill="none" stroke-width="30" stroke-linecap="round" stroke-linejoin="miter">
+             <path d=" M 47.5 43 H 72 C 88 43, 96 52, 100 68 L 134 205 C 138 221, 151 232, 168 232 H 285 C 302 232, 313 222, 317 205 L 340 102.5 H 161"/>
+          </g>
+          <g fill="currentColor">
+             <circle cx="180.5" cy="276" r="20"/>
+             <circle cx="268" cy="276" r="20"/>
+          </g>
+         </svg>
+         <svg class="icon-fill" width="370" height="325" viewBox="0 0 370 325">
+           <g fill="none" stroke-width="35" stroke-linecap="round" stroke-linejoin="miter">
+              <path d=" M 47.5 43 H 72 C 88 43, 96 52, 100 68 L 134 205 C 138 221, 151 232, 168 232 H 285 C 302 232, 313 222, 317 205 L 340 102.5 H 161"/>
+           </g>
+           <g fill="currentColor">
+              <circle cx="180.5" cy="276" r="25"/>
+              <circle cx="268" cy="276" r="25"/>
+           </g>
+         </svg>
       </button>
-
       <button class="nav-btn" aria-label="Profile">
-        <object class="icon-line" type="image/svg+xml" data="icon-svg/profile-default.svg"></object>
-        <object class="icon-fill" type="image/svg+xml" data="icon-svg/profile-active.svg"></object>
-      </button>
+        <svg class="icon-line" viewBox="0 0 512 512"  fill="none"> <circle cx="256" cy="145" r="92" stroke-width="40"/> <path d="M80 432 V390 C80 330 125 282 186 282 C211 282 229 300 256 300 C283 300 301 282 326 282 C387 282 432 330 432 390 V432 Z" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <svg class="icon-fill" viewBox="0 0 550 550">
+          <path d=" M 256 34 A 126 126 0 1 0 256 286 A 126 126 0 1 0 256 34 Z M 256 80 A 80 80 0 1 1 256 240 A 80 80 0 1 1 256 80 Z"/>
+          <path d=" M 95 490 C 62 490 42 468 42 435 L 42 411 C 42 329 107 273 181 286 C 207 291 228 304 256 304 C 284 304 305 291 331 286 C 405 273 470 329 470 411 L 470 435 C 470 468 450 490 417 490 Z M 88 444 L 424 444 L 424 411 C 424 354 379 321 338 332 C 309 340 287 350 256 350 C 225 350 203 340 174 332 C 133 321 88 354 88 411 Z"/>
+        </svg>
+        </button>
     `;
 
     document.body.appendChild(navbar);
