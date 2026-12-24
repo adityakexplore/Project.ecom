@@ -6,8 +6,6 @@
     const style = document.createElement('style');
 
     style.textContent = `
-      * { margin: 0; padding: 0; box-sizing: border-box; }
-      body { background: #000; }
       .navbar { position: fixed; bottom: 5px; left: 50%; transform: translateX(-50%); width: 90%; border-radius: 20px; opacity: 80%; border: none; background: #1c1c1e; display: flex; justify-content: space-around; align-items: center; padding: 8px; }
       .nav-btn {
         display: flex;
