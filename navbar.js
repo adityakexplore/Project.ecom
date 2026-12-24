@@ -75,18 +75,17 @@
       </button>
 
       <button class="nav-btn" aria-label="Search">
-        <embed class="icon-line" src="icon-svg/search-default.svg" type="image/svg+xml">
-        <embed class="icon-fill" src="icon-svg/search-active.svg" type="image/svg+xml">
+        <object class="icon-line" type="image/svg+xml" data="icon-svg/search-default.svg"></object>
+        <object class="icon-fill" type="image/svg+xml" data="icon-svg/search-active.svg"></object>
       </button>
-
       <button class="nav-btn" aria-label="Cart">
-        <embed class="icon-line" src="icon-svg/cart-default.svg" type="image/svg+xml">
-        <embed class="icon-fill" src="icon-svg/cart-active.svg" type="image/svg+xml">
+        <object class="icon-line" type="image/svg+xml" data="icon-svg/cart-default.svg"></object>
+        <object class="icon-fill" type="image/svg+xml" data="icon-svg/cart-active.svg"></object>
       </button>
 
       <button class="nav-btn" aria-label="Profile">
-        <embed class="icon-line" src="icon-svg/profile-default.svg" type="image/svg+xml">
-        <embed class="icon-fill" src="icon-svg/profile-active.svg" type="image/svg+xml">
+        <object class="icon-line" type="image/svg+xml" data="icon-svg/profile-default.svg"></object>
+        <object class="icon-fill" type="image/svg+xml" data="icon-svg/profile-active.svg"></object>
       </button>
     `;
 
