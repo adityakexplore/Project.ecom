@@ -72,7 +72,8 @@
       <span class="droplet"></span>
 
       <button class="nav-btn active" aria-label="Home">
-        <embed class="icon-line" src="icon-svg/home-default.svg" type="image/svg+xml">
+        <object class="icon-line" type="image/svg+xml" data="icon-svg/home-default.svg"></object>
+
         <embed class="icon-fill" src="icon-svg/home-active.svg" type="image/svg+xml">
       </button>
 
