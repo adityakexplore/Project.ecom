@@ -71,8 +71,7 @@
 
       <button class="nav-btn active" aria-label="Home">
         <object class="icon-line" type="image/svg+xml" data="icon-svg/home-default.svg"></object>
-
-        <embed class="icon-fill" src="icon-svg/home-active.svg" type="image/svg+xml">
+        <object class="icon-fill" type="image/svg+xml" data="icon-svg/home-active.svg"></object>
       </button>
 
       <button class="nav-btn" aria-label="Search">
