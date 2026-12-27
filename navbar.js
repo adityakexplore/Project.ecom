@@ -11,7 +11,7 @@
         width: 0;
         height: 0;
         background: #3a3a3e;
-        border-radius: 18px;
+        border-radius: 20px;
         z-index: 0;
         pointer-events: none;
       }
