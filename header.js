@@ -4,7 +4,7 @@ header {
     align-items: center;
     width: 100%;
     min-height: 70px;
-    background-color: #f7f7f7;
+    background-color: #ffffff;
     margin: 0;
     padding: 0 2rem;
     justify-content: space-between;
