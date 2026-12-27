@@ -2,7 +2,7 @@
   function initNavbar() {
     const style = document.createElement('style');
     style.textContent = `
-      .navbar { position: fixed; bottom: 5px; left: 50%; transform: translateX(-50%); width: 90%; border-radius: 20px; opacity: 80%; border: none; background: #1c1c1e; display: flex; justify-content: space-around; align-items: center; padding: 8px; }
+      .navbar { position: fixed; bottom: 5px; left: 50%; transform: translateX(-50%); width: 90%; border-radius: 24px; opacity: 80%; border: none; background: #1c1c1e; display: flex; justify-content: space-around; align-items: center; padding: 8px; }
       .nav-btn { display: flex; justify-content: center; align-items: center; padding: 8px 20px; margin: 0; border: none; outline: none; appearance: none; -webkit-appearance: none; background: transparent !important; background-color: transparent !important; box-shadow: none !important; color: #8e8e93; cursor: pointer; position: relative; z-index: 1; transition: color .25s; }
       .droplet {
         position: absolute;
