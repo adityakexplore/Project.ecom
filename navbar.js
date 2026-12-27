@@ -15,16 +15,7 @@
         z-index: 0;
         pointer-events: none;
       }
-
-      .nav-btn svg {
-        width: 22px;
-        height: 22px;
-        fill: none;
-        stroke: currentColor;
-        stroke-width: 2;
-        stroke-linecap: round;
-        stroke-linejoin: round;
-      }
+      .nav-btn svg { width: 22px; height: 22px; background: transparent !important; background-color: transparent !important; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
       .nav-btn .icon-fill {
         display: none;
         fill: currentColor;
