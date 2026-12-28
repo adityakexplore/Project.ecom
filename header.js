@@ -27,7 +27,7 @@ header {
     width: clamp(36px, 4vw, 44px);
     height: clamp(36px, 4vw, 44px);
     border-radius: 50%;
-    background-color: #f4e3cf;
+    background-color: transparent;
     display: flex;
     align-items: center;
     justify-content: center;
